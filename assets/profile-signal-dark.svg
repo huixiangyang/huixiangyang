@@ -68,7 +68,7 @@
     </g>
     <text class="label" x="30" y="8">YANG HUIXIANG / LIVE FIELD NOTE</text>
   </g>
-  <text class="micro" x="1144" y="47" text-anchor="end">UPDATED 29 NOV 2026 16:47 CST</text>
+  <text class="micro" x="1144" y="47" text-anchor="end">UPDATED 30 NOV 2026 17:53 CST</text>
 
   <text class="headline" x="56" y="121">
     <tspan>Work</tspan><tspan class="headline-accent"> / </tspan><tspan>in motion</tspan>
@@ -76,7 +76,7 @@
   <text class="label" x="58" y="151">PUBLIC ENGINEERING ACTIVITY, RENDERED AS A DAILY FIELD NOTE</text>
 
   <text class="label" x="56" y="211">TODAY&apos;S OPERATING PRINCIPLE</text>
-  <text class="principle" x="56" y="252"><tspan x="56" dy="0">Ship the whole loop.</tspan></text>
+  <text class="principle" x="56" y="252"><tspan x="56" dy="0">Calm interface. Rigorous</tspan><tspan x="56" dy="35">system.</tspan></text>
   <line x1="56" y1="302" x2="168" y2="302" stroke="#d27b60" stroke-width="2" />
   <circle cx="181" cy="302" r="3" fill="#6ba9b5" />
   <text class="mode" x="197" y="306">DEEP WORK</text>
@@ -137,7 +137,7 @@
         </g>
         <g transform="translate(908 359)">
           <text class="metric-index" x="0" y="0">04</text>
-          <text class="metric-value" x="38" y="0">3</text>
+          <text class="metric-value" x="38" y="0">0</text>
           <text class="metric-label" x="38" y="22">PULL REQUESTS / 90D</text>
         </g>
   <text class="micro" x="1144" y="392" text-anchor="end">OBSERVE / TRACE / SHIP</text>
