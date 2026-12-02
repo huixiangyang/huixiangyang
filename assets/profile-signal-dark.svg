@@ -68,7 +68,7 @@
     </g>
     <text class="label" x="30" y="8">YANG HUIXIANG / LIVE FIELD NOTE</text>
   </g>
-  <text class="micro" x="1144" y="47" text-anchor="end">UPDATED 02 DEC 2026 01:24 CST</text>
+  <text class="micro" x="1144" y="47" text-anchor="end">UPDATED 03 DEC 2026 06:44 CST</text>
 
   <text class="headline" x="56" y="121">
     <tspan>Work</tspan><tspan class="headline-accent"> / </tspan><tspan>in motion</tspan>
@@ -76,7 +76,7 @@
   <text class="label" x="58" y="151">PUBLIC ENGINEERING ACTIVITY, RENDERED AS A DAILY FIELD NOTE</text>
 
   <text class="label" x="56" y="211">TODAY&apos;S OPERATING PRINCIPLE</text>
-  <text class="principle" x="56" y="252"><tspan x="56" dy="0">Measure before you guess.</tspan></text>
+  <text class="principle" x="56" y="252"><tspan x="56" dy="0">Build for the next handoff.</tspan></text>
   <line x1="56" y1="302" x2="168" y2="302" stroke="#d27b60" stroke-width="2" />
   <circle cx="181" cy="302" r="3" fill="#6ba9b5" />
   <text class="mode" x="197" y="306">DEEP WORK</text>
